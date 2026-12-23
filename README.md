@@ -2,6 +2,10 @@
 
 A lightweight Windows system tray application that fills your screen with a single color. Useful for testing display accuracy, checking for dead pixels, or creating a clean backdrop.
 
+![Left: the color picker. Right: the screen filled with the selected color.](docs/screenshot.png)
+
+Left: the color picker, opened from the tray icon. Right: the screen after pressing `Ctrl+Shift+B`. Taken on Windows Server 2025.
+
 ## Features
 
 - **Full-screen color overlay** with multi-monitor support
